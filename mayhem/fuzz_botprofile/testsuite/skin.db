@@ -1,0 +1,17 @@
+Default
+	Skin = 0
+	WeaponPreference = awp
+	WeaponPreference = glock
+	Team = ANY
+End
+Skin Custom
+	Model = urban
+End
+Template X
+	Skin = Custom
+	VoicePitch = 120
+End
+X Bob
+	Team = CT
+	Cost = 5
+End

@@ -1,0 +1,4 @@
+"de_aztec"
+"fy_snow" "\minplayers\1\maxplayers\32"
+notamap
+cs_office

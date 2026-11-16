@@ -1,0 +1,14 @@
+Place A
+End
+Chatter FollowMe
+	Radio EVENT_RADIO_FOLLOW_ME
+	Place A
+	follow.wav
+	Count 3
+	three.wav
+End
+Chatter Taking
+	Radio EVENT_RADIO_TAKING_FIRE
+	Important
+	taking_fire.wav
+End

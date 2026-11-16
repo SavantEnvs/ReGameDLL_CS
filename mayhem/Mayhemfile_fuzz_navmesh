@@ -1,0 +1,9 @@
+project: savantenvs/ReGameDLL_CS
+target: fuzz_navmesh
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_navmesh/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_navmesh
+    libfuzzer: true
+    timeout: 30

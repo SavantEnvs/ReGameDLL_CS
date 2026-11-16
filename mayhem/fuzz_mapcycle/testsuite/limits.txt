@@ -1,0 +1,5 @@
+de_dust2 "\minplayers\2\maxplayers\16"
+// comment
+cs_italy "\minplayers\4"
+de_nuke "\maxplayers\20\extra\1"
+de_train

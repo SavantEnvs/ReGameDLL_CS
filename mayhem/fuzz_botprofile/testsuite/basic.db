@@ -1,0 +1,36 @@
+Default
+	Aggression = 50
+	Skill = 50
+	Teamwork = 50
+	Cost = 0
+	VoicePitch = 100
+	VoiceBank = Default
+	WeaponPreference = none
+	ReactionTime = 0.3
+	AttackDelay = 0.0
+	Difficulty = EASY+NORMAL+HARD+EXPERT
+	Skin = 0
+End
+Template Elite
+	Aggression = 80
+	Skill = 100
+	Teamwork = 70
+	Cost = 2000
+	WeaponPreference = ak47
+	WeaponPreference = deagle
+	Difficulty = HARD+EXPERT
+	Skin = 2
+End
+Template Rookie
+	Team = CT
+	Difficulty = EASY
+End
+Elite Rex
+	Team = T
+	Skill = 90
+End
+Rookie Joe
+End
+Elite+Rookie Ann
+	WeaponPreference = m4a1
+End

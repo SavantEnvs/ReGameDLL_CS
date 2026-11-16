@@ -1,0 +1,16 @@
+Defaults
+	Duration 10
+	Priority 100
+	KeepOld false
+	Class Normal
+	Decay 3
+	Type Hint
+	Interrupt Now
+End
+TutorMessage YOU_FIRED_A_SHOT
+	String "#Tutor_Msg_You_Fired"
+	Duration 5
+	Priority 200
+	KeepOld true
+	Type Scenario
+End

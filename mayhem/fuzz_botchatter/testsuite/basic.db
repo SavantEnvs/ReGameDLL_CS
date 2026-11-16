@@ -1,0 +1,22 @@
+BaseDir bot/
+Place Kitchen
+	hello.wav
+	there.wav
+End
+Place Roof
+	Place ANY
+	up_here.wav
+End
+Chatter Greeting
+	Place UNDEFINED
+	hi.wav
+	Count Many
+	hey_all.wav
+	Count 2
+	two_of_us.wav
+	Important
+End
+Chatter CoverMe
+	Radio EVENT_RADIO_COVER_ME
+	cover_me.wav
+End

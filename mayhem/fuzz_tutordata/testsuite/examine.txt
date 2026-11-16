@@ -1,0 +1,20 @@
+TutorMessage ONE
+	String "one"
+	Class Examine
+	Type FriendDeath
+	Lifetime 20
+	DuplicateID 4
+	MinDisplayTimeOverride 2
+	MinRepeatInterval 30
+	KeepOld updatecontent
+	Interrupt Never
+End
+TutorMessage TWO
+	Type EnemyDeath
+End
+TutorMessage THREE
+	Type Buy
+	Type Career
+	Type InGameHint
+	Type EndGame
+End
